@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodigy Stopwatch</title>
+    <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+    <div class="stopwatch-container">
+        <h1>Stopwatch</h1>
+        <div id="display">00:00:00.00</div>
+        
+        <div class="controls">
+            <button id="startPauseBtn" onclick="startPause()">Start</button>
+            <button id="lapBtn" onclick="recordLap()" disabled>Lap</button>
+            <button id="resetBtn" onclick="reset()">Reset</button>
+        </div>
+
+        <ul id="lapsList"></ul>
+    </div>
+    <script src="task2.js"></script>
+</body>
+</html>
